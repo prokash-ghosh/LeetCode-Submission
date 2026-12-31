@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0136-single-number) |
+| [0209-minimum-size-subarray-sum](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0704-binary-search) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0069-sqrtx) |
+| [0209-minimum-size-subarray-sum](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0209-minimum-size-subarray-sum) |
 | [0367-valid-perfect-square](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0704-binary-search) |
@@ -86,4 +88,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0209-minimum-size-subarray-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
