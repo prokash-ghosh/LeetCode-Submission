@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0704-binary-search) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -83,10 +85,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0169-majority-element) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
@@ -96,4 +100,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0209-minimum-size-subarray-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
