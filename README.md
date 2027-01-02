@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0125-valid-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String Matching
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/0169-majority-element) |
+| [1796-second-largest-digit-in-a-string](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/prokash-ghosh/LeetCode-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
